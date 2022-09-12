@@ -3,5 +3,5 @@
 
 ---
 
-## <a name="lesson-01">Introduction and Kotlin Characteristics</a>
+## <a name="lesson-01">Lesson 01 - Introduction and Kotlin Characteristics</a>
 
