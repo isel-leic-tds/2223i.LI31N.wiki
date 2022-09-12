@@ -4,3 +4,4 @@
 * [Lessons](lessons)
 * [Evaluation _em português_](evaluation)
 * [Homeworks](homework)
+* [Curricular plan](https://cc.isel.pt/academia/leic-en/tds-en/)
