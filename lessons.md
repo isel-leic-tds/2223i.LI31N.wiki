@@ -7,9 +7,14 @@
 
 * Characterizing Kotlin programming environment
 * Programming languages retrospective and comparison with Kotlin.
-* Since functional programming languages to object oriented, Java, JavaScript, C#, Scala, etc
-* Software and source code quality criteria: Reliability, Testability, Readability and Extensibility.
-* Lesson approach:
-  * Github
-  * Multi-module project (one module per lesson) with gradle wrapper
+* Since _functional programming_ languages to _object oriented_, Lisp, Java, JavaScript, C#, Scala, etc
+* Software and source code quality criteria: _Reliability_, _Testability_, _Readability_ and _Extensibility_.
+* Lessons approach:
+  * Git repository
+  * Multi-module project (one module per lesson) with gradle wrapper (version 7.5.1)
+  * Kotlin release 1.6....
+  * IntelliJ 2022
   * Homework workouts
+***
+* [Homework 01](homework#homework-01--naifdate-12-9-2022)
+
