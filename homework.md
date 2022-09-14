@@ -15,3 +15,16 @@ Implement the `NaifDate` class and its member functions `nextMonth(): Int` and `
     val d2 = NaifDate(28, 12, 2022)
     println(d2.addDays(43)) // 9-2-2023
 ```
+
+## Homework 02 - FixedStack (_14-9-2022_)
+
+Define the new class `FixedStack` that implements the interface `Stack` with an immutable approach.
+
+```
+interface Stack<T> {
+    fun push(item: T) : Stack<T>
+    fun peek(): T
+    fun isEmpty(): Boolean
+    fun pop(): Stack<T>
+}
+```
