@@ -33,7 +33,6 @@
 * Limit Mutability
 * Kotlin _mutable properties_ (`var`) versus _immutable_ (`val`)
 * Implement `Stack` interface based on auxiliary `class Node<T>(val item: T, val next: Node<T>?)` with the expected behavior:
-
 <table>
 <tr>
 <td>
@@ -60,8 +59,6 @@ fun main() {
   stk.peek() // throws NoSuchElementException
 }
 ```
-***
-* [Homework 02](homework#homework-02---fixedstack-14-9-2022)
 
 </td>
 </tr>
@@ -70,6 +67,8 @@ fun main() {
 ***
 * [Encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
 * [Immutable object](https://en.wikipedia.org/wiki/Immutable_object)
+***
+* [Homework 02](homework#homework-02---fixedstack-14-9-2022)
 
 ## <a name="lesson-03">Lesson 03 - Unit Testing</a>
 
