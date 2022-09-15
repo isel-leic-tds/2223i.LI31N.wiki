@@ -1,6 +1,7 @@
 **Lessons:**
 * _12-09-2022_ - [Lesson 01 - Introduction and Kotlin Characteristics](#lesson-01)
 * _14-09-2022_ - [Lesson 02 - Encapsulation and Limit Mutability](#lesson-02)
+* _14-09-2022_ - [Lesson 03 - Unit Testing](#lesson-03)
 
 ---
 
@@ -59,6 +60,8 @@ fun main() {
   stk.peek() // throws NoSuchElementException
 }
 ```
+***
+* [Homework 02](homework#homework-02---fixedstack-14-9-2022)
 
 </td>
 </tr>
@@ -67,3 +70,23 @@ fun main() {
 ***
 * [Encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
 * [Immutable object](https://en.wikipedia.org/wiki/Immutable_object)
+
+## <a name="lesson-03">Lesson 03 - Unit Testing</a>
+
+* "_isolate each part of the program and show that the individual parts are correct_"
+* E.g. refactoring the former `main()` in individual _unit tests_:
+  * `new instance of Stack should be empty`
+  * `last pushed item is the peeked item`
+  * `after pop of a Stack with single item it stays empty`
+  * `pop an empty stack throws NoSuchElementException`
+  * `peek an empty stack throws NoSuchElementException`
+* Unit testing frameworks (e.g. JUnit, TestNG, etc) provide:
+  * Strict, written contract, through annotations (e.g. `@Test`, `@Expect`, etc).
+  * API to express and evaluate the expected behavior (i.e. _assertions_).
+  * Automated runtime to scan, perform and collect tests results.
+* E.g. `kotlin.test.` API:
+  * `assertEquals(expected, actual)`
+  * `assertTrue(condition)`
+  * `assertFailsWith<ExceptionClass> { ... /* block */ ... }`
+***
+* [Unit testing](https://en.wikipedia.org/wiki/Unit_testing)
