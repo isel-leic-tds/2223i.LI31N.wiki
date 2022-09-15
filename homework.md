@@ -20,6 +20,10 @@ Implement the `NaifDate` class and its member functions `nextMonth(): Int` and `
 
 Define the new class `FixedStack` that implements the interface `Stack` with an immutable approach.
 
+<table>
+<tr>
+<td>
+
 ```
 interface Stack<T> {
     fun push(item: T) : Stack<T>
@@ -28,3 +32,19 @@ interface Stack<T> {
     fun pop(): Stack<T>
 }
 ```
+
+</td>
+<td>
+
+class FixedStack<T> : Stack<T>{
+    private val head : Node<T>? = null
+
+    override fun push(item: T): Stack<T> = TODO("Not yet implemented")
+    override fun peek(): T = TODO("Not yet implemented")
+    override fun isEmpty(): Boolean = TODO("Not yet implemented")
+    override fun pop(): Stack<T> = TODO("Not yet implemented")
+}
+
+</td>
+</tr>
+</table>
