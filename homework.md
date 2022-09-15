@@ -36,7 +36,7 @@ interface Stack<T> {
 </td>
 <td>
 
-```
+```kotlin
 class FixedStack<T> : Stack<T>{
     private val head : Node<T>? = null
 
@@ -45,6 +45,7 @@ class FixedStack<T> : Stack<T>{
     override fun isEmpty(): Boolean = TODO("Not yet implemented")
     override fun pop(): Stack<T> = TODO("Not yet implemented")
 }
+```
 
 </td>
 </tr>
