@@ -4,7 +4,7 @@ Share your source code with user `fmcarvalho` in a private Github repository nam
 
 Implement the `NaifDate` class and its member functions `nextMonth(): Int` and `addDays(inc: Int): NaifDate` according to the following behavior:
 
-```
+```kotlin
     println(NaifDate(28, 10, 2022).nextMonth()) // 11
     println(NaifDate(28, 11, 2022).nextMonth()) // 12
     println(NaifDate(28, 12, 2022).nextMonth()) // 1
@@ -24,7 +24,7 @@ Define the new class `FixedStack` that implements the interface `Stack` with an 
 <tr>
 <td>
 
-```
+```kotlin
 interface Stack<T> {
     fun push(item: T) : Stack<T>
     fun peek(): T
@@ -36,6 +36,7 @@ interface Stack<T> {
 </td>
 <td>
 
+```
 class FixedStack<T> : Stack<T>{
     private val head : Node<T>? = null
 
