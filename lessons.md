@@ -95,13 +95,27 @@ fun main() {
 
 * Limit Mutability, E.g. Implementation of an immutable `FixedStack`
 * Implementation of an immutable `NaifDate`
-* Classes and data classes
+* Classes and data classes (implement canonical methods based on its properties)
 * Classes may have a primary constructor and one or more secondary constructors. 
 * The primary constructor is a part of the class header.
 * Initialization code can be placed in _initializer blocks_ prefixed with the `init` keyword.
-*`Any` - the root of the Kotlin class hierarchy
+* `Any` - the root of the Kotlin class hierarchy
   * Canonical functions: `equals`, `hashCode` e `toString`
 * Modifiers: `abstract`, `open`, and `override`
 * E.g. `override fun toString(): String = "$day-$month-$year"`
 ***
 * [Homework 03](homework#homework-03--naifdate-19-9-2022)
+
+## <a name="lesson-05">Lesson 05 - Types</a>
+
+* Classes and data classes
+* Equality - Structural equality (== a check for equals())
+* Referential equality (=== two references point to the same object)
+* Properties with _custom accessors_ - called every time you access the property (this way you can implement a computed property)
+
+## <a name="lesson-05">Lesson 06 - Enum Types</a>
+
+* Implement a prefix calculator for integer expressions.
+* v1 – without typed operator
+* v2 – with a type operator (i.e. Strongly Typed)
+* Enum Types
