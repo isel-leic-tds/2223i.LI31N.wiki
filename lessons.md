@@ -130,5 +130,17 @@ fun main() {
 * Enumerated Type (e.g. Kotlin `enum class`):
   * A data type with a set of named values, i.e. _constants_ (e.g. `SUM`, `DIV`, etc)
   * Each _constant_ is an instance of its enumerated type (e.g. `Operator`)
+* _Companion Object_ - its members can be called simply by using the class name as the qualifier (e.g. `Operator.parse(...)`)
+* E.g. 
+```kotlin
+enum class Operator(private val opr: Char) {
+  ...
+  companion object {
+      fun parse(opr: Char) : Operator {
+          return values().find { it.opr == opr } ?: throw IllegalArgumentException()
+      }
+  }
+}
+```
 ***
 * [Homework 04](homework#homework-04---naifdate-21-9-2022)
