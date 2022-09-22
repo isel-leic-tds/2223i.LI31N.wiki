@@ -54,3 +54,7 @@ class FixedStack<T> : Stack<T>{
 ## Homework 03 -NaifDate (_19-9-2022_)
 
 Fix bug in `addDays(days: Int)` of `NaifDate` of lesson 4 and implement unit tests to check the correct behavior of `NaifDate`.
+
+## Homework 04 - NaifDate (_21-9-2022_)
+
+Implement a new version of `NaifDate` with a strongly typed `Month` rather than an `Int`.
