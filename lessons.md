@@ -3,6 +3,8 @@
 * _14-09-2022_ - [Lesson 02 - Encapsulation and Limit Mutability](#lesson-02)
 * _14-09-2022_ - [Lesson 03 - Unit Testing](#lesson-03)
 * _19-09-2022_ - [Lesson 04 - Types](#lesson-04)
+* _21-09-2022_ - [Lesson 05 - Types](#lesson-05)
+* _21-09-2022_ - [Lesson 06 - Enumerated Types](#lesson-06)
 
 ---
 
@@ -95,7 +97,7 @@ fun main() {
 
 * Limit Mutability, E.g. Implementation of an immutable `FixedStack`
 * Implementation of an immutable `NaifDate`
-* Classes and data classes (implement canonical methods based on its properties)
+* Classes and data classes (provides implementation of canonical methods based on its properties)
 * Classes may have a primary constructor and one or more secondary constructors. 
 * The primary constructor is a part of the class header.
 * Initialization code can be placed in _initializer blocks_ prefixed with the `init` keyword.
@@ -108,14 +110,23 @@ fun main() {
 
 ## <a name="lesson-05">Lesson 05 - Types</a>
 
-* Classes and data classes
-* Equality - Structural equality (== a check for equals())
-* Referential equality (=== two references point to the same object)
+* Classes and data classes (provides implementation of canonical methods based on its properties)
+* Inspecting resulting data classes with `javap` (e.g. `toString()` and `equals()`)
+* Equality - Structural equality (`==` a check for `equals()`)
+* Referential equality (`===` two references point to the same object)
 * Properties with _custom accessors_ - called every time you access the property (this way you can implement a computed property)
+* Property _versus_ Custom getter:
+  * `val nextMonth = month % 12 + 1` => `private final int nestMonth;` (JVM field)
+  * `val nextMonth get() = month % 12 + 1` => `private final int getNextMonth();` (JVM function)
 
-## <a name="lesson-05">Lesson 06 - Enum Types</a>
+## <a name="lesson-05">Lesson 06 - Enumerated Types</a>
 
 * Implement a prefix calculator for integer expressions.
-* v1 – without typed operator
-* v2 – with a type operator (i.e. Strongly Typed)
-* Enum Types
+* Object oriented approach => `interface IntExpr { fun eval() : Int }`
+  * `IntExpr` `<|-----` `IntExprLiteral`
+  * `IntExpr` `<|-----` `IntExprOperator`
+* v1 – without typed operator - Operator is a `Char`
+* v2 – with a typed operator (i.e. Strongly Typed)
+* Enumerated Type (e.g. Kotlin `enum class`):
+  * A data type with a set of named values, i.e. _constants_ (e.g. `SUM`, `DIV`, etc)
+  * Each _constant_ is an instance of its enumerated type (e.g. `Operator`)
