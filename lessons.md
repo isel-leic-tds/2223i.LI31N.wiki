@@ -130,3 +130,5 @@ fun main() {
 * Enumerated Type (e.g. Kotlin `enum class`):
   * A data type with a set of named values, i.e. _constants_ (e.g. `SUM`, `DIV`, etc)
   * Each _constant_ is an instance of its enumerated type (e.g. `Operator`)
+***
+* [Homework 04](homework#homework-04---naifdate-21-9-2022)
