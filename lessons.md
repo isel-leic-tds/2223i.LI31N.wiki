@@ -6,6 +6,8 @@
 * _21-09-2022_ - [Lesson 05 - Types](#lesson-05)
 * _21-09-2022_ - [Lesson 06 - Enumerated Types](#lesson-06)
 * _26-09-2022_ - [Lesson 07 - Polymorphism _versus_ Pattern Matching](#lesson-07)
+* _28-09-2022_ - [Lesson 08 - Domain model](#lesson-08)
+* _28-09-2022_ - [Lesson 09 - Manage instances and states](#lesson-09)
 
 ---
 
@@ -166,3 +168,27 @@ fun IntExpr.eval(): Int = when(this) {
     is IntExprOperator -> opr.eval(a.eval(), b.eval())
 }
 ```
+
+## <a name="lesson-08">Lesson 08 - Domain model</a>
+
+* Structuring modules to build a TicTacToe game for UI console and GUI (graphical user interface):
+   1. `tictactoe-model`
+   2. `ui` – console single-device
+   3. `storage` - persistence in Document Database - NoSQL | MongoDB
+   4. `ui` – console between devices
+<a href="http://yuml.me/edit/90eda8c8"><img src="https://yuml.me/90eda8c8.svg"></a>
+* `tictactoe-model`: `Player`, `Position`, `Move` and `Board`
+<a href="http://yuml.me/edit/d451f938"><img src="https://yuml.me/d451f938.svg"></a>
+* runtime checks — require() and check()
+* `IllegalArgumentException` and `IllegalStateException`
+
+## <a name="lesson-09">Lesson 09 - Manage instances and states</a>
+
+* Manage invalid states
+<a href=" https://yuml.me/edit/16d53e0b"><img src="https://yuml.me/16d53e0b.svg"></a>
+* Manage `Position` instances
+* ` private constructor`
+* Make `Position(..., ...)` forward to:
+  * `companion object { operator fun invoke(l: Int, c: Int): Position {...}}`
+* Parentheses are translated to calls to `invoke` with appropriate number of arguments.
+
