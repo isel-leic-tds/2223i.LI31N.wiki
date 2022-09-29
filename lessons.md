@@ -155,7 +155,7 @@ enum class Operator(private val opr: Char) {
 * Association `--->` _versus_ Inheritance  `-----|>`
 * UML classes diagrams. 
 * E.g. `NaifDate` with `Month` and `IntExprOperator` with `Operator`
-<a href="https://yuml.me/edit/e24d189d"><img src="https://yuml.me/e24d189d.svg"></a>
+<a href="https://yuml.me/edit/e24d189d"><img height="300" src="https://yuml.me/e24d189d.svg"></a>
 * **Sealed** classes and interfaces represent restricted class hierarchies that provide more control over inheritance
 * `sealed` _versus_ `open`
 * Implementing functional approach for `IntExpr`
@@ -176,16 +176,16 @@ fun IntExpr.eval(): Int = when(this) {
    2. `ui` – console single-device
    3. `storage` - persistence in Document Database - NoSQL | MongoDB
    4. `ui` – console between devices
-<a href="http://yuml.me/edit/90eda8c8"><img src="https://yuml.me/90eda8c8.svg"></a>
+<a href="http://yuml.me/edit/90eda8c8"><img  height="200" src="https://yuml.me/90eda8c8.svg"></a>
 * `tictactoe-model`: `Player`, `Position`, `Move` and `Board`
-<a href="http://yuml.me/edit/d451f938"><img src="https://yuml.me/d451f938.svg"></a>
+<a href="http://yuml.me/edit/d451f938"><img  height="200" src="https://yuml.me/d451f938.svg"></a>
 * runtime checks — require() and check()
 * `IllegalArgumentException` and `IllegalStateException`
 
 ## <a name="lesson-09">Lesson 09 - Manage instances and states</a>
 
 * Manage invalid states
-<a href=" https://yuml.me/edit/16d53e0b"><img src="https://yuml.me/16d53e0b.svg"></a>
+<a href=" https://yuml.me/edit/16d53e0b"><img  height="300" src="https://yuml.me/16d53e0b.svg"></a>
 * Manage `Position` instances
 * ` private constructor`
 * Make `Position(..., ...)` forward to:
