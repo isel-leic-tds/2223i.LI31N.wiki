@@ -179,16 +179,17 @@ fun IntExpr.eval(): Int = when(this) {
 * <a href="http://yuml.me/edit/90eda8c8"><img  height="200" src="https://yuml.me/90eda8c8.svg"></a>
 * `tictactoe-model`: `Player`, `Position`, `Move` and `Board`
 * <a href="http://yuml.me/edit/d451f938"><img  height="200" src="https://yuml.me/d451f938.svg"></a>
-* runtime checks — require() and check()
+* runtime checks — `require()` and `check()`
 * `IllegalArgumentException` and `IllegalStateException`
 
 ## <a name="lesson-09">Lesson 09 - Manage instances and states</a>
 
-* Manage invalid states
-* <a href=" https://yuml.me/edit/16d53e0b"><img  height="300" src="https://yuml.me/16d53e0b.svg"></a>
 * Manage `Position` instances
 * ` private constructor`
 * Make `Position(..., ...)` forward to:
   * `companion object { operator fun invoke(l: Int, c: Int): Position {...}}`
 * Parentheses are translated to calls to `invoke` with appropriate number of arguments.
-
+* Manage invalid states
+* <a href=" https://yuml.me/edit/16d53e0b"><img  height="300" src="https://yuml.me/16d53e0b.svg"></a>
+* [Type checks and casts](https://kotlinlang.org/docs/typecasts.html)
+* "Unsafe" cast operator, E.g. `(board as BoardWin).winner`
