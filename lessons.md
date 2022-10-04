@@ -8,6 +8,7 @@
 * _26-09-2022_ - [Lesson 07 - Polymorphism _versus_ Pattern Matching](#lesson-07)
 * _28-09-2022_ - [Lesson 08 - Domain model](#lesson-08)
 * _28-09-2022_ - [Lesson 09 - Manage instances and states](#lesson-09)
+* _04-10-2022_ - [Lesson 10 - OOP _versus_ Functional](#lesson-10)
 
 ---
 
@@ -176,6 +177,7 @@ fun IntExpr.eval(): Int = when(this) {
    2. `ui` – console single-device
    3. `storage` - persistence in Document Database - NoSQL | MongoDB
    4. `ui` – console between devices
+   5. `gui` - graphical user interface
 * <a href="http://yuml.me/edit/90eda8c8"><img  height="200" src="https://yuml.me/90eda8c8.svg"></a>
 * `tictactoe-model`: `Player`, `Position`, `Move` and `Board`
 * <a href="http://yuml.me/edit/d451f938"><img  height="200" src="https://yuml.me/d451f938.svg"></a>
@@ -193,3 +195,57 @@ fun IntExpr.eval(): Int = when(this) {
 * <a href=" https://yuml.me/edit/16d53e0b"><img  height="300" src="https://yuml.me/16d53e0b.svg"></a>
 * [Type checks and casts](https://kotlinlang.org/docs/typecasts.html)
 * "Unsafe" cast operator, E.g. `(board as BoardWin).winner`
+
+## <a name="lesson-09">Lesson 10 - OOP _versus_ Functional</a>
+
+* `lesson10-tictactoe-ui` module depending of `lesson09-tictactoe-model`
+*  `lesson10-tictactoe-ui\build.gradle.kts` contains:
+   * `dependencies { implementation(project(":lesson09-tictactoe-model"))` ... }
+* _Command_ processing loop (i.e. `readCommandsOop`):
+  1. Read console input arguments
+  2. Parse arguments and find corresponding _command_
+  3. Execute _command_ and show:
+     1. the new State (i.e. `Board`) on success
+     2. error message if failed.
+* `fun readCommandsOop(cmds: Map<String, CommandOop>)`
+* _Command_ OOP _versus_ Functional:
+<table>
+<tr>
+<td>
+
+```kotlin
+interface CommandOop {
+  fun action(board: Board?, args: List<String>) : Board?
+  fun show(board: Board)
+  val syntax : String
+}
+...
+object CmdQuitOop : CommandOop {
+  override fun action(board: Board?, args: List<String>) = null
+  override fun show(board: Board) {}
+  override val syntax: String get() = "quit"
+}
+
+```
+
+</td>
+<td>
+
+```kotlin
+class CommandFp (
+  val action: (Board?, List<String>) -> Board?,
+  val show: (Board?) -> Unit,
+  val syntax : String
+)
+...
+val cmdQuitFp = CommandFp(
+    action = { _, _ -> null },
+    show = { },
+    syntax = "quit"
+)
+
+```
+
+</td>
+</tr>
+</table>
