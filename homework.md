@@ -58,3 +58,9 @@ Fix bug in `addDays(days: Int)` of `NaifDate` of lesson 4 and implement unit tes
 ## Homework 04 - NaifDate (_21-9-2022_)
 
 Implement a new version of `NaifDate` with a strongly typed `Month` rather than an `Int`.
+
+## Homework 05 - CommandFp (_03-10-2022_)
+
+Implement in `TictactoeCmdsFp.kt` the definition of commands `QUIT`, `START` and `PLAY` as instances of `CommandFp`. 
+
+Use previous commands in a new function `readCommandsFp(cmds: Map<String, CommandFp>)` to perform the tic tac toe game with console user interface.
