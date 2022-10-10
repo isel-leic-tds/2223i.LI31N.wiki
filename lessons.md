@@ -196,7 +196,7 @@ fun IntExpr.eval(): Int = when(this) {
 * [Type checks and casts](https://kotlinlang.org/docs/typecasts.html)
 * "Unsafe" cast operator, E.g. `(board as BoardWin).winner`
 
-## <a name="lesson-09">Lesson 10 - OOP _versus_ Functional</a>
+## <a name="lesson-10">Lesson 10 - OOP _versus_ Functional</a>
 
 * `lesson10-tictactoe-ui` module depending of `lesson09-tictactoe-model`
 *  `lesson10-tictactoe-ui\build.gradle.kts` contains:
