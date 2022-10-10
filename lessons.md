@@ -9,6 +9,7 @@
 * _28-09-2022_ - [Lesson 08 - Domain model](#lesson-08)
 * _28-09-2022_ - [Lesson 09 - Manage instances and states](#lesson-09)
 * _04-10-2022_ - [Lesson 10 - OOP _versus_ Functional](#lesson-10)
+* _10-10-2022_ - [Lesson 11 - Generics](#lesson-11)
 
 ---
 
@@ -249,3 +250,14 @@ val cmdQuitFp = CommandFp(
 </td>
 </tr>
 </table>
+
+## <a name="lesson-11">Lesson 11 - Generics</a>
+
+* Generic classes with _type parameters_, e.g. `class A<T> { ... }`
+* Generic functions with _type parameters_, e.g. `fun <T> foo() { ... }`
+* Generic classes or functions are used with _type arguments_:
+  * `A<String>()`
+  * `foo<Int>()`
+* If the _type arguments_ can be inferred, for example, from the _actual parameters_, you can omit the _type arguments_
+* E.g. `Board` may be inferred in `readCommandsOop<Board>(mapOf("QUIT" to QuitCommandOop, ..))`
+* Refactor `tictactoe-ui` with an auxiliary `ui-generic` module.
