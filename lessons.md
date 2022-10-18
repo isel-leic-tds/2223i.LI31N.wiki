@@ -10,6 +10,9 @@
 * _28-09-2022_ - [Lesson 09 - Manage instances and states](#lesson-09)
 * _04-10-2022_ - [Lesson 10 - OOP _versus_ Functional](#lesson-10)
 * _10-10-2022_ - [Lesson 11 - Generics](#lesson-11)
+* _14-10-2022_ - Lesson 13 - Lab 1 - Workout
+* _14-10-2022_ - Lesson 14 - Lab 2 - Workout
+* _17-10-2022_ - [Lesson 12 - Unit test of console IO](#lesson-12)
 
 ---
 
@@ -261,3 +264,20 @@ val cmdQuitFp = CommandFp(
 * If the _type arguments_ can be inferred, for example, from the _actual parameters_, you can omit the _type arguments_
 * E.g. `Board` may be inferred in `readCommandsOop<Board>(mapOf("QUIT" to QuitCommandOop, ..))`
 * Refactor `tictactoe-ui` with an auxiliary `ui-generic` module.
+
+
+## <a name="lesson-12">Lesson 12 - Unit test of console IO</a>
+
+* [Kotlin Lambdas](https://kotlinlang.org/docs/lambdas.html#anonymous-functions)
+* `return` with label e.g. `return@filter`
+* Function Reference
+***
+* Standard input and output, i.e. `System.in` and `System.out`
+* Redirect standard IO, i.e. `System.setIn()` and `System.setOut()`
+* `java.io` and `InputStream` and `OutputStream` hierarchy.
+* Filters e.g. `PrintStream`
+* IO in memory `ByteArrayInputStream` and `ByteArrayOutputStream`
+* Implementing an utility function
+```kotlin
+fun redirectInOut(stmts: List<String>, block: () -> Unit) : List<String>
+```
