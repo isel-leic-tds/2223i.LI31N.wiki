@@ -17,7 +17,6 @@
 * _19-10-2022_ - [Lesson 16 - Serialization and TicTactToe between processes](#lesson-16)
 * _24-10-2022_ - [Lesson 17 - Serialization and TicTactToe between processes](#lesson-17)
 
-
 ---
 
 ## <a name="lesson-01">Lesson 01 - Introduction and Kotlin Characteristics</a>
@@ -298,7 +297,7 @@ fun redirectInOut(stmts: List<String>, block: () -> Unit) : List<String>
 * [CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete) - four basic operations of persistent storage.
 * Design generic interface `Storage<K, T>` inspired by [Data Mapper](https://martinfowler.com/eaaCatalog/dataMapper.html) design pattern.
 * Implementation of `FileStorage<K,V>` for file system.
-* Dependency of _factory_, i.e. `() -> T` inspired by [https://en.wikipedia.org/wiki/Abstract_factory_pattern](https://en.wikipedia.org/wiki/Abstract_factory_pattern)
+* Dependency of _factory_, i.e. `() -> T` inspired by [Abstract Factory Pattern](https://en.wikipedia.org/wiki/Abstract_factory_pattern)
 ```kotlin
 interface Storage<K, T> {
     fun new(id: K): T
@@ -311,7 +310,7 @@ interface Storage<K, T> {
 
 ## <a name="lesson-16">Lesson 16 - Serialization and TicTactToe between processes</a>
 
-* [Serialization](https://en.wikipedia.org/wiki/Serialization) -  process of translating _object state_ into a _stream_ that can be stored.
+* [Serialization](https://en.wikipedia.org/wiki/Serialization) -  process of translating _object state_ into a _stream_ that can be stored or transmitted, and reconstructed.
 * `serialize(object) -> stream`
 * `deserialize(stream) -> object`
 * Resulting _stream_ can be in binary or text format (e.g. XML, YAML, JSON, or other).
@@ -326,7 +325,7 @@ interface StringSerializer<T> {
 * Unit tests for `FileStorage` with a simple `DummyEntity`
 * Serialization of a complex graph of objects.
 * E.g. `Board` `--->` `Move` `--->` `Position`
-* Implement auxiliary functions `serialize()` and `deserializeTo...()`
+* Implement auxiliary functions `serialize()` and `deserializeTo...()` on each entity: `Board`, `Move`.
 * Unit test for `FileStorage<String, Board>` with a `StringSerializer<Board>`
 ***
 TicTactToe between processes:
