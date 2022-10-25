@@ -342,11 +342,16 @@ TicTactToe between processes:
 * Deserialization based on information of `KClass` of each object.
 ```kotlin
 when(kind) {
-  BoardRun::class.simpleName -> BoardRun(moves, moves.last().player)
+  BoardRun::class.simpleName -> BoardRun(moves, lastPlayer)
   BoardDraw::class.simpleName -> BoardDraw(moves)
-  BoardWin::class.simpleName -> BoardWin(moves, moves.last().player)
+  BoardWin::class.simpleName -> BoardWin(moves, lastPlayer)
 }
 ```
 * `MyClass::class` -  getting the runtime reference to a Kotlin class.
 * Reimplement commands for `Game`, i.e. `CommandOop<Game>`
 * New commands depend of `Storage<String, Board>`
+* Deploy and run tictactoe UI:
+```
+gradlew lesson17-tictactoe-ui-storage:jar
+java -jar lesson17-tictactoe-ui-storage\build\libs\lesson17-tictactoe-ui-storage.jar
+```
