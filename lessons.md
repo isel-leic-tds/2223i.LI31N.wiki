@@ -16,6 +16,9 @@
 * _19-10-2022_ - [Lesson 15 - Storage, Data Mapper and Factory](#lesson-15)
 * _19-10-2022_ - [Lesson 16 - Serialization and TicTactToe between processes](#lesson-16)
 * _24-10-2022_ - [Lesson 17 - Serialization and TicTactToe between processes](#lesson-17)
+* _26-10-2022_ - Lesson 18 - Lab 3 - Workout
+* _26-10-2022_ - Lesson 19 - Lab 4 - Workout
+* _31-10-2022_ - [Lesson 20 - Storage with MongoDb](#lesson-20)
 
 ---
 
@@ -355,3 +358,11 @@ when(kind) {
 gradlew lesson17-tictactoe-ui-storage:jar
 java -jar lesson17-tictactoe-ui-storage\build\libs\lesson17-tictactoe-ui-storage.jar
 ```
+
+## <a name="lesson-20">Lesson 20 - Storage with MongoDb</a>
+
+* MongoDB data model: _db_ `-->*` _collection_ `-->*` _document_
+* _collection_ like a folder or table and _document_ like a file or row.
+* cloud.mongodb.com: _organization_ `-->*` _project_ `-->*` _cluster_ `-->*` _db_
+* Implement `class MongoStorage<K : String, T>(...) : Storage<K, T>`
+* `tictactoe-ui-storage-mongo`
