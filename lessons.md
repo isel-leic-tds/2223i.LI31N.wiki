@@ -21,6 +21,7 @@
 * _31-10-2022_ - [Lesson 20 - Storage with MongoDb](#lesson-20)
 * _02-11-2022_ - Lesson 21 - Lab 5 - Workout
 * _02-11-2022_ - Lesson 22 - Lab 6 - Workout
+* _07-11-2022_ - [Lesson 23 - Compose Intro](#lesson-23)
 
 ---
 
@@ -368,3 +369,44 @@ java -jar lesson17-tictactoe-ui-storage\build\libs\lesson17-tictactoe-ui-storage
 * cloud.mongodb.com: _organization_ `-->*` _project_ `-->*` _cluster_ `-->*` _db_
 * Implement `class MongoStorage<K : String, T>(...) : Storage<K, T>`
 * `tictactoe-ui-storage-mongo`
+
+## <a name="lesson-23">Lesson 23 - Compose Intro</a>
+
+[Compose Mental Model:](https://developer.android.com/jetpack/compose/mental-model)
+* _Declarative UI model_ `=>` regenerate the entire screen from scratch, then apply only the necessary changes.
+* _Compose_ is a declarative UI framework - build UI by defining a set of _composable functions_.
+* _composable function_ = take in data and emit UI elements. E.g.:
+```kotlin
+@Composable fun Greeting(name: String) { Text("Hello $name") }
+```
+* _composable function_ is idempotent and free of side-effects.
+  * _indempotent_ - behaves the same way when called multiple times with the same argument.
+  * _free of side-effects_, such as modifying properties or global variables.
+* When the user interacts with the UI, the UI raises _Events_ e.g. `onClick`.
+* _Events_ `=>` notify the app logic `=>` change the app's _State_
+* _State_ changes `=>` _composable functions_ are called with new data `=>` UI elements are redrawn
+* _Recomposition_:
+  * Composable functions can execute in any order
+  * Composable functions can run in parallel
+  * Recomposition skips as much as possible
+* _composable function's_ arguments are representations of the UI _State_.
+* [Managing State](https://developer.android.com/jetpack/compose/state)
+***
+* gradle _Run scripts_
+* InteliJ Settings - _Build and run using_: `Gradle`
+* `build.graddle.kts`:
+```kotlin
+plugins {
+    id("org.jetbrains.kotlin.jvm") version "1.7.20"
+    id("org.jetbrains.compose") version "1.2.0"
+}
+dependencies {
+    implementation(compose.desktop.currentOs)
+    ...
+}
+compose.desktop {
+    application {
+        mainClass = "pt.isel.AppKt"
+    }
+}
+```
