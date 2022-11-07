@@ -19,6 +19,8 @@
 * _26-10-2022_ - Lesson 18 - Lab 3 - Workout
 * _26-10-2022_ - Lesson 19 - Lab 4 - Workout
 * _31-10-2022_ - [Lesson 20 - Storage with MongoDb](#lesson-20)
+* _02-11-2022_ - Lesson 21 - Lab 5 - Workout
+* _02-11-2022_ - Lesson 22 - Lab 6 - Workout
 
 ---
 
