@@ -410,3 +410,10 @@ compose.desktop {
     }
 }
 ```
+
+## <a name="lesson-24">Lesson 24 - TicTacToe GUI with Compose</a>
+
+1. [x] [Compose Mental Model:](https://developer.android.com/jetpack/compose/mental-model)
+2. [x] [Managing State](https://developer.android.com/jetpack/compose/state)
+3. [ ] [Compose modifiers](https://developer.android.com/jetpack/compose/modifiers)
+4. [ ] [Material Components and layouts](https://developer.android.com/jetpack/compose/layouts/material)
