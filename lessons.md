@@ -22,6 +22,8 @@
 * _02-11-2022_ - Lesson 21 - Lab 5 - Workout
 * _02-11-2022_ - Lesson 22 - Lab 6 - Workout
 * _07-11-2022_ - [Lesson 23 - Compose Intro](#lesson-23)
+* _09-11-2022_ - [Lesson 24 - TicTacToe GUI with Compose (single device without storage)](#lesson-24)
+* _09-11-2022_ - [Lesson 25 - Compose `Dialog` and `MenuBar`](#lesson-25)
 
 ---
 
@@ -411,9 +413,19 @@ compose.desktop {
 }
 ```
 
-## <a name="lesson-24">Lesson 24 - TicTacToe GUI with Compose</a>
+## <a name="lesson-24">Lesson 24 - TicTacToe GUI with Compose (single device without storage)</a>
 
-  1. [x] [Compose Mental Model:](https://developer.android.com/jetpack/compose/mental-model)
-  2. [x] [Managing State](https://developer.android.com/jetpack/compose/state)
-  3. [ ] [Compose modifiers](https://developer.android.com/jetpack/compose/modifiers)
-  4. [ ] [Material Components and layouts](https://developer.android.com/jetpack/compose/layouts/material)
+* Outline:
+  * [x] 1. [Compose Mental Model:](https://developer.android.com/jetpack/compose/mental-model)
+  * [x] 2. [Managing State](https://developer.android.com/jetpack/compose/state)
+  * [ ] 3. [Compose modifiers](https://developer.android.com/jetpack/compose/modifiers)
+  * [ ] 4. [Material Components and layouts](https://developer.android.com/jetpack/compose/layouts/material)
+***
+* TicTacToe GUI with Compose (single device without storage)
+  * `@Composable fun Cell(lin: Int, col: Int, player: Player?, action: (Position) -> Unit )`
+  * `@Composable fun BoardView(board: Board, action: (Position) -> Unit)`
+
+## <a name="lesson-25">Lesson 25 - Compose `Dialog` and `MenuBar`</a>
+
+* [Dialogs](https://github.com/JetBrains/compose-jb/tree/master/tutorials/Window_API_new#dialogs)
+* [MenuBar](https://github.com/JetBrains/compose-jb/tree/master/tutorials/Tray_Notifications_MenuBar_new#menubar)
