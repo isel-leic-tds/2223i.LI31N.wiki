@@ -399,7 +399,7 @@ java -jar lesson17-tictactoe-ui-storage\build\libs\lesson17-tictactoe-ui-storage
 * `build.graddle.kts`:
 ```kotlin
 plugins {
-    id("org.jetbrains.kotlin.jvm") version "1.7.20"
+    id('org.jetbrains.kotlin.jvm') version "1.7.20"
     id("org.jetbrains.compose") version "1.2.0"
 }
 dependencies {
