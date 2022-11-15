@@ -24,6 +24,7 @@
 * _07-11-2022_ - [Lesson 23 - Compose Intro](#lesson-23)
 * _09-11-2022_ - [Lesson 24 - TicTacToe GUI with Compose (single device without storage)](#lesson-24)
 * _09-11-2022_ - [Lesson 25 - Compose `Dialog` and `MenuBar`](#lesson-25)
+* _14-11-2022_ - [Lesson 26 - UI thread and blocking issues](#lesson-26)
 
 ---
 
@@ -429,3 +430,16 @@ compose.desktop {
 
 * [Dialogs](https://github.com/JetBrains/compose-jb/tree/master/tutorials/Window_API_new#dialogs)
 * [MenuBar](https://github.com/JetBrains/compose-jb/tree/master/tutorials/Tray_Notifications_MenuBar_new#menubar)
+
+## <a name="lesson-26">Lesson 26 - UI thread and blocking issues</a>
+
+* Blocking IO, e.g.:
+  * File streams: `val str = file.readText()`
+  * MongoDB driver: `val doc = collection.findOneById(id)`
+  * HTTP: `val body = URL(...).readText()`
+* Blocking IO `=>` the _Result_ `==` _Returned value_, i.e. `str`, `doc`, `body`
+* Blocking IO `=>` the caller's _thread_ waits (i.e. _blocking_) for operation completion.
+* UI Thread is blocking whenever it performs blocking IO.
+* UI Thread is blocking `=>` GUI will freeze (e.g. circular tap shadow in the center of the board).
+<br>
+<img src="tictactoe-gui-freeze.png" width="200">
