@@ -443,3 +443,22 @@ compose.desktop {
 * UI Thread is blocking `=>` GUI will freeze (e.g. circular tap shadow in the center of the board).
 <br>
 <img src="tictactoe-gui-freeze.png" width="200">
+
+## <a name="lesson-27">Lesson 27 - Non-blocking IO _versus_ Threads _versus_ Coroutines</a>
+
+* `requestChuckNorrisParallel()` - New thread to perform blocking IO.
+  * Avoid it! Threads are for CPU bound work!
+* `requestChuckNorrisNio()` - With non-blocking IO via JDK `HttpClient`.
+***
+* _Coroutine_ - instance of _suspendable_ computation.
+* A _coroutine_ is NOT bound to any particular _thread_.
+* _Structured Concurrency_:
+  *  new coroutines can be only launched in a specific CoroutineScope, which delimits the lifetime of the coroutine. 
+  * ensures that coroutines  are not lost and do not leak.
+  * An outer scope cannot complete until all its children coroutines complete.
+* Special functions:
+  * `launch {...} ` - _coroutine builder_ that starts a separate coroutine and returns a `Job` `<=>` `Promise<Void>`
+  * `async {...} ` - _coroutine builder_ that starts a separate coroutine and returns a `Deferred<T>` `<=>` `Promise<T>`
+  * `delay()` -  special _suspending function_
+  * `runBlocking {...}` - _coroutine builder_ that bridges the non-coroutine world with coroutines.
+  * `coroutineScope {...}` - used inside any suspending function to perform multiple concurrent operations.
