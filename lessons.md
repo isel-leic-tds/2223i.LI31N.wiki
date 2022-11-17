@@ -449,15 +449,15 @@ compose.desktop {
 ## <a name="lesson-27">Lesson 27 - Non-blocking IO _versus_ Threads _versus_ Coroutines</a>
 
 * ["_For decades, as developers we are confronted with a problem to solve - how to prevent our applications from **blocking**._"](https://kotlinlang.org/docs/async-programming.html)
-* Synchronous Call `=>` the _Result_ `==` _Returned value_ (_Blocking_)
-* Asynchronous Call `=>` [many approaches](https://kotlinlang.org/docs/async-programming.html), e.g. call `f1()` and `f2()` asynchronously:
+* Synchronous Calls `=>` the _Result_ `==` _Returned value_ (_Blocking_)
+* Concurrent Calls `=>` [many approaches](https://kotlinlang.org/docs/async-programming.html):
   1. Multithreading: `thread { r1 = f1() ... }; r2 = f2() ...` (**!!!! Blocking !!!**)
   2. Callbacks: `f1 { err, r1 -> ... }; f2 { err, r2 -> ... }`
   3. [Promises](https://en.wikipedia.org/wiki/Futures_and_promises): `f1().then { r1 -> ... }; f2().then { r2 -> ... };`
   4. [Async function](https://en.wikipedia.org/wiki/Async/await): `async function foo { const r1 = await f1(); const r2 = await f2(); }`
   5. Suspend function: `suspend fun foo() { val r1 = f1(); val r2 = f2(); }`
-* Notice 1. despite being asynchronous, it is **blocking** each calling thread.
-* Notice 4. and 5. are **NOT** running `f1()` and `f2()` concurrently (although, **non-blocking**).
+* **Notice** 1. despite being **concurrent**, it is **blocking** each calling thread.
+* **Notice** 4. and 5. are running `f1()` and `f2()` **NOT concurrently** (although, **non-blocking**).
 * `requestChuckNorrisParallel()` - New thread to perform blocking IO.
   * Avoid it !!!! Threads are for CPU bound work!
 * `requestChuckNorrisNio()` - With non-blocking IO via native JDK `HttpClient`.
