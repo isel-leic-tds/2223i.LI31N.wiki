@@ -27,6 +27,7 @@
 * _14-11-2022_ - [Lesson 26 - UI thread and blocking issues](#lesson-26)
 * _16-11-2022_ - [Lesson 27 - Non-blocking IO _versus_ Threads _versus_ Coroutines](#lesson-27)
 * _16-11-2022_ - [Lesson 28 - Coroutines](#lesson-28)
+* _21-11-2022_ - [Lesson 29 - Asynchronous API and non-blocking IO](#lesson-29)
 
 ---
 
@@ -476,3 +477,13 @@ compose.desktop {
   * `delay()` -  special _suspending function_
   * `runBlocking {...}` - _coroutine builder_ that bridges the non-coroutine world with coroutines.
   * `coroutineScope {...}` - used inside any suspending function to perform multiple concurrent operations.
+
+## <a name="lesson-29">Lesson 29 - Asynchronous API and non-blocking IO</a>
+
+* How to choose third party library for non-blocking IO?
+  1. Popularity
+  2. Idiomatic API according to the programming environment, e.g. kotlin idiomatic suspend functions.
+  3. Reliability => ensure it really uses native non-blocking IO.
+* !!! **NOTICE** !!! Many libraries with Asynchronous API are **not** using non-blocking IO techniques.
+* Using `Ktor` library to implement suspend function `requestChuckNorris()`.
+* Implement `GameAsync` to deal with `Board` and `StorageAsync`.
