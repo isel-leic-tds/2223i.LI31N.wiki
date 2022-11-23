@@ -28,6 +28,8 @@
 * _16-11-2022_ - [Lesson 27 - Non-blocking IO _versus_ Threads _versus_ Coroutines](#lesson-27)
 * _16-11-2022_ - [Lesson 28 - Coroutines](#lesson-28)
 * _21-11-2022_ - [Lesson 29 - Asynchronous API and non-blocking IO](#lesson-29)
+* _23-11-2022_ - Lesson 30 - Lab 7 - `MongoStorageAsync` and beginning _checkers_ GUI compose 
+* _23-11-2022_ - [Lesson 31 - TicTacToe GUI multi device](#lesson-31)
 
 ---
 
@@ -487,3 +489,15 @@ compose.desktop {
 * !!! **NOTICE** !!! Many libraries with Asynchronous API are **not** using non-blocking IO techniques.
 * Using `Ktor` library to implement suspend function `requestChuckNorris()`.
 * Implement `GameAsync` to deal with `Board` and `StorageAsync`.
+
+## <a name="lesson-31">Lesson 31 - TicTacToe GUI multi device</a>
+
+* New interface `StorageAsync` for non-blocking IO
+* `StorageAsync` `<|----` `FileStorageAsync` `---->` `AsynchronousFileChannel`
+* New `Game` extensions dealing with `StorageAsync`
+* New `GameState` commands launching coroutines to interact with `StorageAsync`
+* `InputDialog` for the name of the new game.
+
+## <a name="lesson-31">Lesson 32 - Job and Cancelation</a>
+
+* Multiple HTTP requests concurrently.
