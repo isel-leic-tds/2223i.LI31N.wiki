@@ -30,6 +30,7 @@
 * _21-11-2022_ - [Lesson 29 - Asynchronous API and non-blocking IO](#lesson-29)
 * _23-11-2022_ - Lesson 30 - Lab 7 - `MongoStorageAsync` and beginning _checkers_ GUI compose 
 * _23-11-2022_ - [Lesson 31 - TicTacToe GUI multi device](#lesson-31)
+* _28-11-2022_ - [Lesson 32 - Composing suspending functions](#lesson-32)
 
 ---
 
@@ -498,6 +499,8 @@ compose.desktop {
 * New `GameState` commands launching coroutines to interact with `StorageAsync`
 * `InputDialog` for the name of the new game.
 
-## <a name="lesson-31">Lesson 32 - Job and Cancelation</a>
+## <a name="lesson-32">Lesson 32 - Composing suspending functions</a>
 
 * Multiple HTTP requests concurrently.
+* [Composing suspending functions](https://kotlinlang.org/docs/composing-suspending-functions.html)
+* [Cancellation](https://kotlinlang.org/docs/cancellation-and-timeouts.html)
