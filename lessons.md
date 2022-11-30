@@ -31,6 +31,8 @@
 * _23-11-2022_ - Lesson 30 - Lab 7 - `MongoStorageAsync` and beginning _checkers_ GUI compose 
 * _23-11-2022_ - [Lesson 31 - TicTacToe GUI multi device](#lesson-31)
 * _28-11-2022_ - [Lesson 32 - Composing suspending functions](#lesson-32)
+* _30-11-2022_ - Lesson 33 - Lab 8 - Workout
+* _30-11-2022_ - Lesson 34 - Lab 9 - Workout
 
 ---
 
@@ -504,3 +506,7 @@ compose.desktop {
 * Multiple HTTP requests concurrently.
 * [Composing suspending functions](https://kotlinlang.org/docs/composing-suspending-functions.html)
 * [Cancellation](https://kotlinlang.org/docs/cancellation-and-timeouts.html)
+
+## <a name="lesson-33">Lesson 33 - Lab 8</a>
+
+* [Image And Icons Manipulations](https://github.com/JetBrains/compose-jb/tree/master/tutorials/Image_And_Icons_Manipulations)
