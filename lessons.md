@@ -31,7 +31,7 @@
 * _23-11-2022_ - Lesson 30 - Lab 7 - `MongoStorageAsync` and beginning _checkers_ GUI compose 
 * _23-11-2022_ - [Lesson 31 - TicTacToe GUI multi device](#lesson-31)
 * _28-11-2022_ - [Lesson 32 - Composing suspending functions](#lesson-32)
-* _30-11-2022_ - Lesson 33 - Lab 8 - Workout
+* _30-11-2022_ - [Lesson 33 - Lab 8 - Workout](#lesson-33)
 * _30-11-2022_ - Lesson 34 - Lab 9 - Workout
 
 ---
