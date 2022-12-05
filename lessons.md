@@ -33,6 +33,7 @@
 * _28-11-2022_ - [Lesson 32 - Composing suspending functions](#lesson-32)
 * _30-11-2022_ - [Lesson 33 - Lab 8 - Workout](#lesson-33)
 * _30-11-2022_ - Lesson 34 - Lab 9 - Workout
+* _30-11-2022_ - [Lesson 35 - Exercises](#lesson-35)
 
 ---
 
@@ -510,3 +511,20 @@ compose.desktop {
 ## <a name="lesson-33">Lesson 33 - Lab 8</a>
 
 * [Image And Icons Manipulations](https://github.com/JetBrains/compose-jb/tree/master/tutorials/Image_And_Icons_Manipulations)
+
+## <a name="lesson-35">Lesson 35 - Exercises</a>
+
+[TDS-2122_T1-parte2.pdf](TDS-2122_T1-parte2.pdf)
+
+```kotlin
+fun main() = application {
+  MaterialTheme {
+    val state = WindowState(width= 250.dp, height= Dp.Unspecified)
+    Window(onCloseRequest= ::exitApplication, state= state, title= "Occupancy") {
+      MainContent()
+    }
+  }
+}
+```
+
+<img src="TDS-2122_T1-parte2.jpg" width="500">
