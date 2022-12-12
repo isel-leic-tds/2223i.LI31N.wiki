@@ -38,8 +38,6 @@
 * _07-12-2022_ - Lesson 37 - Lab 11 - Workout
 * _12-12-2022_ - [Lesson 38 - Constructors and Properties](#lesson-35)
 
-
-
 ---
 
 ## <a name="lesson-01">Lesson 01 - Introduction and Kotlin Characteristics</a>
