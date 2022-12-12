@@ -36,7 +36,7 @@
 * _05-12-2022_ - [Lesson 35 - Exercises](#lesson-35)
 * _07-12-2022_ - Lesson 36 - Lab 10 - Workout
 * _07-12-2022_ - Lesson 37 - Lab 11 - Workout
-* _12-12-2022_ - [Lesson 38 - Constructors and Properties](#lesson-35)
+* _12-12-2022_ - [Lesson 38 - Constructors and Properties](#lesson-38)
 
 ---
 
