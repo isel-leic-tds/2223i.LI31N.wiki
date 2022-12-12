@@ -33,7 +33,12 @@
 * _28-11-2022_ - [Lesson 32 - Composing suspending functions](#lesson-32)
 * _30-11-2022_ - [Lesson 33 - Lab 8 - Workout](#lesson-33)
 * _30-11-2022_ - Lesson 34 - Lab 9 - Workout
-* _30-11-2022_ - [Lesson 35 - Exercises](#lesson-35)
+* _05-12-2022_ - [Lesson 35 - Exercises](#lesson-35)
+* _07-12-2022_ - Lesson 36 - Lab 10 - Workout
+* _07-12-2022_ - Lesson 37 - Lab 11 - Workout
+* _12-12-2022_ - [Lesson 38 - Constructors and Properties](#lesson-35)
+
+
 
 ---
 
@@ -528,3 +533,15 @@ fun main() = application {
 ```
 
 <img src="TDS-2122_T1-parte2.jpg" width="500">
+
+## <a name="lesson-38">Lesson 38 - Constructors and Properties</a>
+
+* Primary and secondary [constructors](https://kotlinlang.org/docs/classes.html#constructors).
+* `init` - Initialization code in _initializer blocks_.
+* Default values in constructor parameters.
+* Defining properties in the primary constructor.
+* Getter in properties readOnly(`val`)
+* Setter on read/write properties (`var`)
+* Getters and Setters on global properties.
+* Late-init read/write properties (`lateinit`)
+* Delegated properties (`by`)
