@@ -37,6 +37,10 @@
 * _07-12-2022_ - Lesson 36 - Lab 10 - Workout
 * _07-12-2022_ - Lesson 37 - Lab 11 - Workout
 * _12-12-2022_ - [Lesson 38 - Constructors and Properties](#lesson-38)
+* _14-12-2022_ - Lesson 39 - Lab 12 - Workout
+* _14-12-2022_ - Lesson 40 - Lab 13 - Workout
+* _04-01-2023_ - Lesson 41 - Lab 14 - Workout
+* _04-01-2023_ - [Lesson 42 - Exercises](#lesson-32)
 
 ---
 
@@ -543,3 +547,8 @@ fun main() = application {
 * Getters and Setters on global properties.
 * Late-init read/write properties (`lateinit`)
 * Delegated properties (`by`)
+
+## <a name="lesson-42">Lesson 42 - Exercises</a>
+
+[TDS-2122_T1.pdf](TDS-2122_T1.pdf)
+[TDS-2122_T2.pdf](TDS-2122_T2.pdf)
